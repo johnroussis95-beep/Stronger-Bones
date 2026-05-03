@@ -1,0 +1,1842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stronger Bones Exercise Physiology | Osteoporosis Exercise Programs for Adults 65+</title>
+    <meta name="description" content="Evidence-based exercise programs for adults 65+ with osteoporosis. Improve bone density, strength, and balance. Reduce falls risk with Accredited Exercise Physiologists in Geelong/Melbourne.">
+    <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap)" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e5f74;
+            --primary-dark: #133d4a;
+            --primary-light: #2d8a9e;
+            --accent: #e8a838;
+            --accent-hover: #d49730;
+            --text: #2d3748;
+            --text-light: #4a5568;
+            --bg: #ffffff;
+            --bg-alt: #f7f9fb;
+            --bg-dark: #1a202c;
+            --success: #48bb78;
+            --border: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --radius: 12px;
+            --radius-sm: 8px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background: var(--bg);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', Georgia, serif;
+            line-height: 1.2;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: white;
+            padding: 10px 20px;
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 160px 0 100px;
+            background: linear-gradient(135deg, var(--bg-alt) 0%, #e8f4f8 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 60%;
+            height: 150%;
+            background: radial-gradient(circle, rgba(30, 95, 116, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+
+        .hero-text h1 span {
+            color: var(--accent);
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 24px;
+            font-weight: 500;
+        }
+
+        .hero-description {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            margin-bottom: 32px;
+            max-width: 500px;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 16px 32px;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.2s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image-placeholder {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: var(--radius);
+            padding: 40px;
+            color: white;
+            text-align: center;
+            aspect-ratio: 4/3;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hero-image-placeholder .icon {
+            font-size: 4rem;
+            margin-bottom: 16px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 48px;
+            padding-top: 32px;
+            border-top: 1px solid var(--border);
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 16px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+
+        /* About Section */
+        .about {
+            background: var(--bg);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-image {
+            background: linear-gradient(135deg, var(--bg-alt) 0%, #e8f4f8 100%);
+            border-radius: var(--radius);
+            padding: 40px;
+            text-align: center;
+        }
+
+        .team-icons {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            margin-bottom: 24px;
+        }
+
+        .team-member {
+            text-align: center;
+        }
+
+        .team-avatar {
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px;
+            font-size: 2rem;
+        }
+
+        .team-member h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            color: var(--text);
+        }
+
+        .team-member p {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .about-content h2 {
+            font-size: 2.2rem;
+            color: var(--primary-dark);
+            margin-bottom: 24px;
+        }
+
+        .about-content p {
+            color: var(--text-light);
+            margin-bottom: 24px;
+            font-size: 1.05rem;
+        }
+
+        .benefits-list {
+            list-style: none;
+        }
+
+        .benefits-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .benefits-list li:last-child {
+            border-bottom: none;
+        }
+
+        .check-icon {
+            color: var(--success);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        /* Why Exercise Section */
+        .why-exercise {
+            background: var(--bg-alt);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 32px 24px;
+            border-radius: var(--radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .benefit-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.8rem;
+        }
+
+        .benefit-card h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 12px;
+        }
+
+        .benefit-card p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Program Section */
+        .program {
+            background: var(--bg);
+        }
+
+        .program-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .program-details {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: var(--radius);
+            padding: 48px;
+            color: white;
+        }
+
+        .program-details h3 {
+            font-size: 1.8rem;
+            margin-bottom: 24px;
+        }
+
+        .program-features {
+            list-style: none;
+        }
+
+        .program-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .program-features li:last-child {
+            border-bottom: none;
+        }
+
+        .program-features .icon {
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .program-goal {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: var(--radius-sm);
+            padding: 24px;
+            margin-top: 24px;
+            text-align: center;
+        }
+
+        .program-goal h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            opacity: 0.9;
+        }
+
+        .program-goal p {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .who-we-help h3 {
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            margin-bottom: 24px;
+        }
+
+        .criteria-list {
+            list-style: none;
+            margin-bottom: 32px;
+        }
+
+        .criteria-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 1.05rem;
+        }
+
+        .criteria-list .icon {
+            color: var(--primary);
+            font-size: 1.3rem;
+        }
+
+        /* Marketing Page */
+        .marketing-hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            color: white;
+            padding: 160px 0 80px;
+        }
+
+        .marketing-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 16px;
+        }
+
+        .marketing-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+        }
+
+        /* Strategy Cards */
+        .strategy-section {
+            background: var(--bg-alt);
+        }
+
+        .strategy-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        .strategy-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--shadow);
+        }
+
+        .strategy-card h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .strategy-card h3 .icon {
+            font-size: 1.5rem;
+        }
+
+        .strategy-card p {
+            color: var(--text-light);
+            margin-bottom: 16px;
+        }
+
+        /* Sample Ad Boxes */
+        .ad-sample {
+            background: var(--bg-alt);
+            border-radius: var(--radius-sm);
+            padding: 24px;
+            margin-top: 16px;
+            border-left: 4px solid var(--accent);
+        }
+
+        .ad-sample h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+
+        .ad-sample .ad-headline {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .ad-sample .ad-text {
+            font-size: 0.95rem;
+            color: var(--text);
+        }
+
+        .ad-sample ul {
+            margin: 12px 0;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        .ad-sample ul li {
+            padding: 4px 0;
+            padding-left: 24px;
+            position: relative;
+        }
+
+        .ad-sample ul li::before {
+            content: '✔';
+            position: absolute;
+            left: 0;
+            color: var(--success);
+        }
+
+        /* Timeline Section */
+        .timeline-section {
+            background: var(--bg);
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 48px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-content {
+            flex: 1;
+            background: white;
+            padding: 32px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .timeline-content h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .timeline-content .phase {
+            font-size: 0.85rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .timeline-content ul {
+            padding-left: 20px;
+            color: var(--text-light);
+        }
+
+        .timeline-spacer {
+            flex: 1;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 20px;
+            background: var(--accent);
+            border: 4px solid white;
+            border-radius: 50%;
+            box-shadow: var(--shadow);
+        }
+
+        /* Costs Section */
+        .costs-section {
+            background: var(--bg-alt);
+        }
+
+        .costs-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .cost-card {
+            background: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .cost-card-header {
+            background: var(--primary);
+            color: white;
+            padding: 20px 24px;
+        }
+
+        .cost-card-header h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .cost-card-body {
+            padding: 24px;
+        }
+
+        .cost-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .cost-item:last-child {
+            border-bottom: none;
+        }
+
+        .cost-item span:first-child {
+            color: var(--text);
+        }
+
+        .cost-item span:last-child {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            color: white;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-info h2 {
+            font-size: 2.2rem;
+            margin-bottom: 24px;
+        }
+
+        .contact-info p {
+            opacity: 0.9;
+            margin-bottom: 32px;
+            font-size: 1.1rem;
+        }
+
+        .contact-details {
+            list-style: none;
+        }
+
+        .contact-details li {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 1.05rem;
+        }
+
+        .contact-details .icon {
+            font-size: 1.3rem;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact-form {
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+        }
+
+        .contact-form h3 {
+            color: var(--primary-dark);
+            font-size: 1.5rem;
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            color: var(--text);
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--bg-dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand .logo {
+            color: white;
+            font-size: 1.8rem;
+            margin-bottom: 16px;
+            display: inline-block;
+        }
+
+        .footer-brand p {
+            opacity: 0.7;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .footer-links h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.6;
+        }
+
+        /* Page Navigation */
+        .page-nav {
+            background: var(--bg-alt);
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 72px;
+            z-index: 100;
+        }
+
+        .page-nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+            justify-content: center;
+        }
+
+        .page-nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            padding: 8px 0;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s;
+        }
+
+        .page-nav-links a:hover,
+        .page-nav-links a.active {
+            color: var(--primary);
+            border-bottom-color: var(--primary);
+        }
+
+        /* Page Sections (show/hide) */
+        .page-section {
+            display: none;
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        /* Why Strategy Works */
+        .why-works {
+            background: var(--bg);
+        }
+
+        .why-works-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .why-card {
+            background: var(--bg-alt);
+            border-radius: var(--radius);
+            padding: 28px;
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .why-card .icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .why-card h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+
+        .why-card p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero-content,
+            .about-grid,
+            .program-content,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .costs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                flex-direction: column;
+                padding-left: 50px;
+            }
+
+            .timeline-spacer {
+                display: none;
+            }
+
+            .timeline-dot {
+                left: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-stats {
+                flex-direction: column;
+                gap: 24px;
+            }
+
+            .benefits-grid,
+            .strategy-grid,
+            .why-works-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .page-nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 16px;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        /* Mobile Menu */
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 72px;
+            left: 0;
+            right: 0;
+            background: white;
+            padding: 24px;
+            box-shadow: var(--shadow-lg);
+            z-index: 999;
+        }
+
+        .mobile-menu.active {
+            display: block;
+        }
+
+        .mobile-menu a {
+            display: block;
+            padding: 12px 0;
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .mobile-menu .nav-cta {
+            display: block;
+            text-align: center;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="#" class="logo" onclick="showPage('home')">Stronger<span>Bones</span></a>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#program">Our Program</a></li>
+                <li><a href="#" onclick="showPage('marketing')">Marketing Strategy</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Book Assessment</a>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#" onclick="showPage('home'); toggleMobileMenu()">Home</a>
+        <a href="#about" onclick="toggleMobileMenu()">About</a>
+        <a href="#program" onclick="toggleMobileMenu()">Our Program</a>
+        <a href="#" onclick="showPage('marketing'); toggleMobileMenu()">Marketing Strategy</a>
+        <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+        <a href="#contact" class="nav-cta" onclick="toggleMobileMenu()">Book Assessment</a>
+    </div>
+
+    <!-- HOME PAGE -->
+    <div id="homePage" class="page-section active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Stronger Bones.<br><span>Better Balance.</span><br>Fewer Falls.</h1>
+                        <p class="hero-subtitle">Exercise Physiology for Adults 65+</p>
+                        <p class="hero-description">Evidence-based exercise programs designed specifically for adults with osteoporosis or osteopenia. Build bone strength, improve balance, and reduce your risk of falls.</p>
+                        <div class="hero-cta">
+                            <a href="#contact" class="btn btn-primary">👉 Book Your Initial Assessment</a>
+                            <a href="#program" class="btn btn-secondary">Learn About Our Program</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <div class="stat-number">12</div>
+                                <div class="stat-label">Month Program</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">≥3%</div>
+                                <div class="stat-label">BMD Improvement Goal</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">65+</div>
+                                <div class="stat-label">Age Group Focus</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="hero-image-placeholder">
+                            <div class="icon">🏋️</div>
+                            <h3>Supervised Training</h3>
+                            <p>Safe, effective exercises with Accredited Exercise Physiologists</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <div class="team-icons">
+                            <div class="team-member">
+                                <div class="team-avatar">👨‍⚕️</div>
+                                <h4>Tyrone</h4>
+                                <p>Exercise Physiologist</p>
+                            </div>
+                            <div class="team-member">
+                                <div class="team-avatar">👨‍⚕️</div>
+                                <h4>John</h4>
+                                <p>Exercise Physiologist</p>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-light); font-size: 0.95rem;">Accredited Exercise Physiologists specialising in osteoporosis management</p>
+                    </div>
+                    <div class="about-content">
+                        <h2>About Stronger Bones Exercise Physiology</h2>
+                        <p>At Stronger Bones Exercise Physiology, Tyrone and John provide evidence-based exercise programs designed specifically for adults aged 65+ with osteoporosis or osteopenia.</p>
+                        <p>Our programs are tailored to ensure safety and effectiveness, focusing on three key areas:</p>
+                        <ul class="benefits-list">
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <div>
+                                    <strong>Bone Mineral Density (BMD)</strong><br>
+                                    <span style="color: var(--text-light);">Exercises that stimulate bone growth and slow bone loss</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <div>
+                                    <strong>Strength & Muscle Mass</strong><br>
+                                    <span style="color: var(--text-light);">Resistance training to build functional strength</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <div>
+                                    <strong>Balance & Fall Prevention</strong><br>
+                                    <span style="color: var(--text-light);">Targeted exercises to improve stability and confidence</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Exercise Section -->
+        <section class="why-exercise">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Exercise for Osteoporosis?</h2>
+                    <p>Regular, targeted exercise is one of the most effective ways to manage osteoporosis and reduce fracture risk.</p>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🦴</div>
+                        <h3>Improves Bone Strength</h3>
+                        <p>Weight-bearing and resistance exercises stimulate bone formation and slow bone loss</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🛡️</div>
+                        <h3>Reduces Fracture Risk</h3>
+                        <p>Stronger bones and better balance significantly lower your risk of fractures</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⚖️</div>
+                        <h3>Enhances Balance & Mobility</h3>
+                        <p>Improved stability and coordination for safer daily movement</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💪</div>
+                        <h3>Builds Confidence</h3>
+                        <p>Feel stronger and more confident in your daily activities</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Section -->
+        <section class="program" id="program">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our 12-Month Program</h2>
+                    <p>A comprehensive, evidence-based approach to improving bone health and reducing falls risk.</p>
+                </div>
+                <div class="program-content">
+                    <div class="program-details">
+                        <h3>What's Included</h3>
+                        <ul class="program-features">
+                            <li>
+                                <span class="icon">📋</span>
+                                <div>
+                                    <strong>Initial Clinical Assessment</strong><br>
+                                    Comprehensive evaluation of your health, mobility, and goals
+                                </div>
+                            </li>
+                            <li>
+                                <span class="icon">📝</span>
+                                <div>
+                                    <strong>Individualised Exercise Prescription</strong><br>
+                                    A program tailored specifically to your needs and abilities
+                                </div>
+                            </li>
+                            <li>
+                                <span class="icon">🏋️</span>
+                                <div>
+                                    <strong>Supervised Resistance Training</strong><br>
+                                    Safe, effective strength training with professional guidance
+                                </div>
+                            </li>
+                            <li>
+                                <span class="icon">🚶</span>
+                                <div>
+                                    <strong>Impact & Weight-Bearing Exercises</strong><br>
+                                    Activities designed to stimulate bone growth
+                                </div>
+                            </li>
+                            <li>
+                                <span class="icon">⚖️</span>
+                                <div>
+                                    <strong>Balance Training</strong><br>
+                                    Berg Balance Scale and FSST tracking included
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="program-goal">
+                            <h4>🎯 Program Goal</h4>
+                            <p>≥3% improvement in BMD + reduced falls risk</p>
+                        </div>
+                    </div>
+                    <div class="who-we-help">
+                        <h3>Who We Help</h3>
+                        <ul class="criteria-list">
+                            <li>
+                                <span class="icon">👤</span>
+                                Adults aged 65 and over
+                            </li>
+                            <li>
+                                <span class="icon">🦴</span>
+                                Diagnosed with osteoporosis or osteopenia
+                            </li>
+                            <li>
+                                <span class="icon">⚠️</span>
+                                History or risk of falls
+                            </li>
+                            <li>
+                                <span class="icon">📄</span>
+                                Referred by GP or specialist
+                            </li>
+                        </ul>
+                        <h4 style="margin-bottom: 16px; color: var(--primary-dark);">Ready to Get Started?</h4>
+                        <a href="#contact" class="btn btn-primary">👉 Book Online</a>
+                        <p style="margin-top: 16px; color: var(--text-light); font-size: 0.95rem;">Or ask your GP for a referral to our program.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- MARKETING STRATEGY PAGE -->
+    <div id="marketingPage" class="page-section">
+        <!-- Marketing Hero -->
+        <section class="marketing-hero">
+            <div class="container">
+                <h1>Marketing Strategy</h1>
+                <p>Our combined digital + community-based marketing approach targeting adults aged 65+ with osteoporosis.</p>
+            </div>
+        </section>
+
+        <!-- Page Sub-Navigation -->
+        <nav class="page-nav">
+            <ul class="page-nav-links">
+                <li><a href="#digital" class="active">Digital Marketing</a></li>
+                <li><a href="#community">Community Marketing</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#costs">Costs</a></li>
+                <li><a href="#why-it-works">Why It Works</a></li>
+            </ul>
+        </nav>
+
+        <!-- Digital Marketing Section -->
+        <section class="strategy-section" id="digital">
+            <div class="container">
+                <div class="section-header">
+                    <h2>📱 Digital Marketing Channels</h2>
+                    <p>Strategic online presence to reach and engage our target audience where they're most active.</p>
+                </div>
+                <div class="strategy-grid">
+                    <!-- Facebook -->
+                    <div class="strategy-card">
+                        <h3><span class="icon">📘</span> Facebook (Primary Platform)</h3>
+                        <p><strong>Why Facebook?</strong> It's the most used social platform among older adults with high engagement for health services.</p>
+                        <div class="ad-sample">
+                            <h4>Sample Facebook Ad</h4>
+                            <p class="ad-headline">"Worried about Osteoporosis?"</p>
+                            <p class="ad-text">Improve your bone strength, balance, and confidence with our 12-month exercise program designed for adults 65+.</p>
+                            <ul>
+                                <li>Reduce falls risk</li>
+                                <li>Improve bone density</li>
+                                <li>Supervised by Accredited EPs</li>
+                            </ul>
+                            <p class="ad-text"><strong>👉 Book your first session today</strong></p>
+                            <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 12px;"><em>Visual: Older adult performing supervised resistance training with EP</em></p>
+                        </div>
+                    </div>
+
+                    <!-- Google Ads -->
+                    <div class="strategy-card">
+                        <h3><span class="icon">🔍</span> Google Search Ads</h3>
+                        <p><strong>Purpose:</strong> Capture active search intent from people looking for osteoporosis exercise solutions.</p>
+                        <div class="ad-sample">
+                            <h4>Sample Google Ad</h4>
+                            <p class="ad-headline">Osteoporosis Exercise Program | Geelong</p>
+                            <p class="ad-text">Improve bone density & reduce falls risk. Accredited Exercise Physiologists. Book your assessment today.</p>
+                        </div>
+                    </div>
+
+                    <!-- Website -->
+                    <div class="strategy-card">
+                        <h3><span class="icon">🌐</span> Website (Central Hub)</h3>
+                        <p>Our website serves as the central point for all marketing efforts, featuring:</p>
+                        <ul style="padding-left: 20px; color: var(--text-light); margin-top: 12px;">
+                            <li>Online booking system</li>
+                            <li>Comprehensive program information</li>
+                            <li>Referral forms for GPs</li>
+                            <li>Educational content about osteoporosis</li>
+                        </ul>
+                    </div>
+
+                    <!-- YouTube -->
+                    <div class="strategy-card">
+                        <h3><span class="icon">📺</span> YouTube Video</h3>
+                        <p>Educational video content to build trust and demonstrate expertise.</p>
+                        <div class="ad-sample">
+                            <h4>Sample Video Content</h4>
+                            <p class="ad-headline">"How Exercise Improves Bone Density After 65"</p>
+                            <p class="ad-text">Content includes:</p>
+                            <ul>
+                                <li>Explanation of osteoporosis</li>
+                                <li>Demonstration of safe exercises</li>
+                                <li>Introduction to Tyrone & John</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Instagram -->
+                    <div class="strategy-card">
+                        <h3><span class="icon">📷</span> Instagram (Secondary)</h3>
+                        <p>Used for credibility and brand presence. Cross-posts content from Facebook. No paid advertising on this platform.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Marketing Section -->
+        <section class="strategy-section" id="community" style="background: var(--bg);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🏘️ Community-Based Marketing</h2>
+                    <p>Building trust through local presence and professional relationships.</p>
+                </div>
+                <div class="strategy-grid">
+                    <!-- Flyers -->
+                    <div class="strategy-card">
+                        <h3><span class="icon">📄</span> Flyers & Letter Drops</h3>
+                        <p>Physical marketing materials distributed in local communities.</p>
+                        <div class="ad-sample">
+                            <h4>Sample Flyer</h4>
+                            <p class="ad-headline">"Stronger Bones Start Here"</p>
+                            <p class="ad-text">Osteoporosis-specific exercise program</p>
+                            <ul>
+                                <li>Improve strength & balance</li>
+                                <li>Reduce falls risk</li>
+                            </ul>
+                            <p class="ad-text"><strong>👉 Call or scan QR code to book</strong></p>
+                        </div>
+                    </div>
+
+                    <!-- GP Referrals -->
+                    <div class="strategy-card">
+                        <h3><span class="icon">🏥</span> GP & Health Referrals</h3>
+                        <p>Building referral partnerships with healthcare providers:</p>
+                        <ul style="padding-left: 20px; color: var(--text-light); margin-top: 12px;">
+                            <li>Referral cards placed in clinics</li>
+                            <li>Partnerships with GPs</li>
+                            <li>Connections with physiotherapists</li>
+                            <li>Specialist referral networks</li>
+                        </ul>
+                    </div>
+
+                    <!-- Community Presentations -->
+                    <div class="strategy-card">
+                        <h3><span class="icon">🎤</span> Community Presentations</h3>
+                        <p>Educational talks at local venues:</p>
+                        <ul style="padding-left: 20px; color: var(--text-light); margin-top: 12px;">
+                            <li>Senior centres</li>
+                            <li>U3A groups</li>
+                            <li>Local community halls</li>
+                        </ul>
+                        <div class="ad-sample">
+                            <h4>Example Topic</h4>
+                            <p class="ad-headline">"Preventing Falls & Strengthening Bones After 65"</p>
+                        </div>
+                    </div>
+
+                    <!-- Professional Partnerships -->
+                    <div class="strategy-card">
+                        <h3><span class="icon">🤝</span> Professional Partnerships</h3>
+                        <p>Strategic relationships with specialists:</p>
+                        <ul style="padding-left: 20px; color: var(--text-light); margin-top: 12px;">
+                            <li>Endocrinologists</li>
+                            <li>Rheumatologists</li>
+                            <li>Osteoporosis organisations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="timeline-section" id="timeline">
+            <div class="container">
+                <div class="section-header">
+                    <h2>⏱️ Marketing Timeline</h2>
+                    <p>Phased approach aligned with intervention evidence and exercise adaptation timelines.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <p class="phase">Phase 1: Awareness</p>
+                            <h3>Months 0–3</h3>
+                            <ul>
+                                <li>Launch website</li>
+                                <li>Begin Facebook & Google ads</li>
+                                <li>Distribute flyers</li>
+                                <li>Start referral program</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-spacer"></div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <p class="phase">Phase 2: Engagement</p>
+                            <h3>Months 3–6</h3>
+                            <ul>
+                                <li>Increase ad targeting</li>
+                                <li>Run community talks</li>
+                                <li>Build referral network</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-spacer"></div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <p class="phase">Phase 3: Retention & Outcomes</p>
+                            <h3>Months 6–12</h3>
+                            <ul>
+                                <li>Track BMD & balance improvements</li>
+                                <li>Gather client testimonials</li>
+                                <li>Continued engagement</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-spacer"></div>
+                    </div>
+                </div>
+                <div style="max-width: 600px; margin: 48px auto 0; text-align: center; padding: 24px; background: var(--bg-alt); border-radius: var(--radius); border-left: 4px solid var(--primary);">
+                    <h4 style="color: var(--primary); margin-bottom: 8px;">📚 Evidence Link</h4>
+                    <p style="color: var(--text-light);">Exercise adaptations (e.g., BMD changes) require long-term exposure (6–12+ months), supporting the 12-month intervention timeline.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Costs Section -->
+        <section class="costs-section" id="costs">
+            <div class="container">
+                <div class="section-header">
+                    <h2>💰 Costs & Hourly Rates</h2>
+                    <p>Investment breakdown for our marketing strategy.</p>
+                </div>
+                <div class="costs-grid">
+                    <div class="cost-card">
+                        <div class="cost-card-header">
+                            <h3>📱 Digital Marketing</h3>
+                        </div>
+                        <div class="cost-card-body">
+                            <div class="cost-item">
+                                <span>Website development</span>
+                                <span>$500–$1,500</span>
+                            </div>
+                            <div class="cost-item">
+                                <span>Facebook Ads</span>
+                                <span>$50–$100/week</span>
+                            </div>
+                            <div class="cost-item">
+                                <span>Google Ads</span>
+                                <span>$50–$150/week</span>
+                            </div>
+                            <div class="cost-item">
+                                <span>YouTube video production</span>
+                                <span>$100–$300</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cost-card">
+                        <div class="cost-card-header">
+                            <h3>🏘️ Community Marketing</h3>
+                        </div>
+                        <div class="cost-card-body">
+                            <div class="cost-item">
+                                <span>Flyers/printing</span>
+                                <span>$100–$300</span>
+                            </div>
+                            <div class="cost-item">
+                                <span>Letter drops</span>
+                                <span>$150–$400</span>
+                            </div>
+                            <div class="cost-item">
+                                <span>Community presentations</span>
+                                <span>Free–$100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cost-card">
+                        <div class="cost-card-header">
+                            <h3>👥 Staff Time (Hourly)</h3>
+                        </div>
+                        <div class="cost-card-body">
+                            <div class="cost-item">
+                                <span>Exercise Physiologist</span>
+                                <span>$50–$80/hr</span>
+                            </div>
+                            <div class="cost-item">
+                                <span>Marketing/admin work</span>
+                                <span>$30–$50/hr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why This Strategy Works -->
+        <section class="why-works" id="why-it-works">
+            <div class="container">
+                <div class="section-header">
+                    <h2>✅ Why This Strategy Works</h2>
+                    <p>Our approach is designed specifically for the 65+ demographic and aligns with clinical outcomes.</p>
+                </div>
+                <div class="why-works-grid">
+                    <div class="why-card">
+                        <span class="icon">🎯</span>
+                        <div>
+                            <h4>Targets Where 65+ Actually Engage</h4>
+                            <p>Facebook and GP referrals are the most effective channels for reaching older adults.</p>
+                        </div>
+                    </div>
+                    <div class="why-card">
+                        <span class="icon">🤝</span>
+                        <div>
+                            <h4>Combines Trust + Convenience</h4>
+                            <p>Community-based marketing builds trust while digital provides easy access.</p>
+                        </div>
+                    </div>
+                    <div class="why-card">
+                        <span class="icon">📅</span>
+                        <div>
+                            <h4>Supports Long-Term Adherence</h4>
+                            <p>12-month program structure aligns with marketing messaging for sustained engagement.</p>
+                        </div>
+                    </div>
+                    <div class="why-card">
+                        <span class="icon">📊</span>
+                        <div>
+                            <h4>Aligns with Clinical Outcomes</h4>
+                            <p>Marketing timeline matches evidence for BMD improvements and falls reduction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Section (Shared) -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Ready to start your journey to stronger bones and better balance? Book your initial assessment today or reach out with any questions.</p>
+                    <ul class="contact-details">
+                        <li>
+                            <span class="icon">📍</span>
+                            Geelong / Melbourne
+                        </li>
+                        <li>
+                            <span class="icon">📞</span>
+                            Call Us: (03) XXXX XXXX
+                        </li>
+                        <li>
+                            <span class="icon">📧</span>
+                            info@strongerbones.com.au
+                        </li>
+                        <li>
+                            <span class="icon">🌐</span>
+                            Online Booking Available
+                        </li>
+                    </ul>
+                </div>
+                <div class="contact-form">
+                    <h3>Book Your Assessment</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="referral">How did you hear about us?</label>
+                            <select id="referral" name="referral">
+                                <option value="">Select an option</option>
+                                <option value="gp">GP Referral</option>
+                                <option value="specialist">Specialist Referral</option>
+                                <option value="facebook">Facebook</option>
+                                <option value="google">Google Search</option>
+                                <option value="flyer">Flyer/Letter Drop</option>
+                                <option value="community">Community Presentation</option>
+                                <option value="friend">Friend/Family</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message (Optional)</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your health goals or any questions you have..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Booking Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Stronger<span>Bones</span></a>
+                    <p>Evidence-based exercise programs for adults 65+ with osteoporosis. Improve bone density, strength, and balance with Accredited Exercise Physiologists.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#" onclick="showPage('home')">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#program">Our Program</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#" onclick="showPage('marketing')">Marketing Strategy</a></li>
+                        <li><a href="#">GP Referral Form</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="#">Geelong / Melbourne</a></li>
+                        <li><a href="tel:">Call Us</a></li>
+                        <li><a href="mailto:">Email Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Stronger Bones Exercise Physiology. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Page Navigation
+        function showPage(page) {
+            const homePage = document.getElementById('homePage');
+            const marketingPage = document.getElementById('marketingPage');
+            
+            if (page === 'home') {
+                homePage.classList.add('active');
+                marketingPage.classList.remove('active');
+            } else if (page === 'marketing') {
+                homePage.classList.remove('active');
+                marketingPage.classList.add('active');
+            }
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('active');
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    const target = document.querySelector(href);
+                    if (target) {
+                        e.preventDefault();
+                        const navHeight = document.querySelector('.nav').offsetHeight;
+                        const targetPosition = target.offsetTop - navHeight - 20;
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Form submission handling
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your booking request! We will be in touch within 24–48 hours to confirm your initial assessment.');
+            this.reset();
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('.nav');
+            if (window.scrollY > 50) {
+                nav.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            } else {
+                nav.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
